@@ -1,0 +1,9 @@
+{
+  "name": "floydeez-store-v1",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Floydeez online snack store and WhatsApp Cloud API ordering bot",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "dev": "node --watch server.js" },
+  "dependencies": { "dotenv": "^16.4.7", "express": "^4.21.2", "express-session": "^1.18.1" }
+}
