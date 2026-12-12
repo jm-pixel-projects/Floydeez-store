@@ -12,8 +12,8 @@ const PORT = process.env.PORT || 3000;
 
 app.set('trust proxy', 1);
 
-const DB_DIR = path.join(__dirname, 'data');
-const DB_FILE = path.join(DB_DIR, 'store.json');
+const DB_DIR = __dirname;
+const DB_FILE = path.join(__dirname, 'data.json');
 
 const states = new Map();
 const processedMessages = new Set();
