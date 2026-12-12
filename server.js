@@ -68,6 +68,8 @@ async function processWhatsAppWebhook(body){const entries=body.entry||[];for(con
  else {reply='I did not understand that. Type MENU to see the options.';}
  states.set(from,state);await sendWhatsApp(from,reply);
  }}}}
-
+app.get('/', (req, res) => {
+  res.send('Welcome to Floydeez Store! WhatsApp Ordering System is Running.');
+});
 app.get('/health',(req,res)=>res.json({ok:true,service:'Floydeez Store V1.0'}));
 app.listen(PORT,()=>console.log(`Floydeez Store is running at http://localhost:${PORT}`));
