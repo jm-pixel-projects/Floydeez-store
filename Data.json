@@ -1,0 +1,26 @@
+{
+  "products": [
+    {"id":"PN001","name":"Coated Peanuts - Barbecue","category":"Coated Peanuts","variant":"Brown","weight":"To be confirmed","price":0,"description":"Crunchy barbecue-coated peanuts.","image":"","active":true,"stock":0},
+    {"id":"PN002","name":"Coated Peanuts - Caramel","category":"Coated Peanuts","variant":"Red","weight":"To be confirmed","price":0,"description":"Sweet caramel-coated peanuts.","image":"","active":true,"stock":0},
+    {"id":"PN003","name":"Coated Peanuts - Honey & Chilli","category":"Coated Peanuts","variant":"Red","weight":"To be confirmed","price":0,"description":"A sweet and spicy peanut snack.","image":"","active":true,"stock":0},
+    {"id":"PN004","name":"Coated Peanuts - Honey & Salt","category":"Coated Peanuts","variant":"Yellow","weight":"To be confirmed","price":0,"description":"A balanced honey and salt flavour.","image":"","active":true,"stock":0},
+    {"id":"PN005","name":"Coated Peanuts - Salted Caramel","category":"Coated Peanuts","variant":"Orange","weight":"To be confirmed","price":0,"description":"Sweet salted-caramel peanuts.","image":"","active":true,"stock":0},
+    {"id":"PN006","name":"Coated Peanuts - Sweet Chilli","category":"Coated Peanuts","variant":"Pink","weight":"To be confirmed","price":0,"description":"A sweet chilli peanut snack.","image":"","active":true,"stock":0},
+    {"id":"PP001","name":"Popcorn - Caramelised Biscuit","category":"Popcorn","variant":"Orange","weight":"30g","price":0,"description":"Caramelised biscuit flavour popcorn.","image":"","active":true,"stock":0},
+    {"id":"PP002","name":"Popcorn - Caramel","category":"Popcorn","variant":"Red","weight":"30g","price":0,"description":"Classic caramel popcorn.","image":"","active":true,"stock":0},
+    {"id":"PP003","name":"Popcorn - Chocolate","category":"Popcorn","variant":"Purple","weight":"30g","price":0,"description":"Chocolate-flavoured popcorn.","image":"","active":true,"stock":0},
+    {"id":"PP004","name":"Popcorn - Coconut","category":"Popcorn","variant":"White","weight":"30g","price":0,"description":"Coconut-flavoured popcorn.","image":"","active":true,"stock":0},
+    {"id":"PP005","name":"Popcorn - Cola","category":"Popcorn","variant":"Blue","weight":"30g","price":0,"description":"Cola-flavoured popcorn.","image":"","active":true,"stock":0},
+    {"id":"PP006","name":"Popcorn - Peanut Butter","category":"Popcorn","variant":"Yellow","weight":"30g","price":0,"description":"Peanut butter-flavoured popcorn.","image":"","active":true,"stock":0}
+  ],
+  "orders": [],
+  "settings": {
+    "storeName":"Floydeez Snacks",
+    "currency":"KES",
+    "whatsappNumber":"",
+    "paymentMethods":["M-PESA","Pay on Delivery"],
+    "mpesaTill":"",
+    "deliveryNote":"Delivery fee will be confirmed by the seller.",
+    "storeNotice":"Welcome to Floydeez Snacks!"
+  }
+}
